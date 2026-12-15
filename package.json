@@ -1,0 +1,28 @@
+{
+  "name": "dsh-windows-suite",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Windows capability suite for DeepSeek Harness — a collection of Windows system components, each exposed to the agent as its own tool.",
+  "license": "MIT",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "scripts",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "engines": {
+    "node": "^22.19 || >=24",
+    "dsh": ">=0.1.0-rc.6"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

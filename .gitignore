@@ -1,0 +1,13 @@
+# Probe harness output, never committed.
+node_modules/
+*.log
+
+# Screenshots and other capture artifacts produced while developing.
+artifacts/
+
+# Python caches (v1)
+__pycache__/
+*.pyc
+
+# v1: 你本机勾选的监控名单（运行配置，不进版本库）
+v1/plugins.json

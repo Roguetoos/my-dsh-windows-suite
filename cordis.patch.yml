@@ -1,0 +1,7 @@
+# dsh-windows-suite — bundle patch layer.
+#
+# The entry id MUST equal the package name: the loader, the profile patch layer
+# and any profile-level override all target this row by that one id.
+- insert:
+    - id: dsh-windows-suite
+      name: 'dsh-windows-suite'
